@@ -27,7 +27,7 @@ export class TranslationService {
 
     // Hero Section
     'hero.greeting': { fr: 'Bonjour, je suis', en: 'Hello, I\'m' },
-    'hero.title': { fr: 'Ingénieur Logiciel IA & Data | Développeur Full-Stack', en: 'AI & Data Software Engineer | Full-Stack Developer' },
+    'hero.title': { fr: 'Ingénieur Logiciel Data & IA | Développeur Full-Stack', en: 'Data & AI Software Engineer | Full-Stack Developer' },
     'hero.bio': { fr: 'Je conçois des applications scalables et des solutions data-driven avec Angular, Spring Boot, Python, SQL, RAG et les technologies LLM.', en: 'I build scalable applications and data-driven solutions with Angular, Spring Boot, Python, SQL, RAG, and LLM technologies.' },
     'hero.viewProjects': { fr: 'Voir les Projets', en: 'View Projects' },
     'hero.myResume': { fr: 'Mon CV', en: 'My Resume' },
